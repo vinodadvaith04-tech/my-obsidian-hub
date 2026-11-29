@@ -11,14 +11,12 @@
             "id": "0027c73b89a86236",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Lab Journal/xAntibody problem!/Complete anti table.md",
-                "mode": "source",
-                "source": false
+                "file": "Programming/Python/Ephys_master_scripts/figure_style/k60_epsc_ipsc/K60_fig_EPSC_frequency.png"
               },
-              "icon": "lucide-file",
-              "title": "Complete anti table"
+              "icon": "lucide-image",
+              "title": "K60_fig_EPSC_frequency"
             }
           }
         ]
@@ -190,9 +188,9 @@
   },
   "active": "0027c73b89a86236",
   "lastOpenFiles": [
+    "Lab Journal/xAntibody problem!/Complete anti table.md",
     "Lab Journal/xAntibody problem!/Anit-bodies.md",
     "Lab Journal/Staining/2. Staining experiment.md",
-    "Lab Journal/xAntibody problem!/Complete anti table.md",
     "Lab Journal/xAntibody problem!",
     "Lab Journal/Staining/1. Staining Experiment.md",
     "Lab Journal/Main experiment/Master table.md",
