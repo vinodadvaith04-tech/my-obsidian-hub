@@ -6,3 +6,10 @@ LAS - March
 Feb 
 NeurotechEU event 
 
+Aleksandra Badura
+NWA-SCANNER.com
+Lara Wieringa 
+Elseline Hoekzema
+Aniko Koriso
+Joram Mul
+
