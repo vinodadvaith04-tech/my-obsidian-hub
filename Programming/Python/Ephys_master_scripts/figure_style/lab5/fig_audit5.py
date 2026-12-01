@@ -37,21 +37,27 @@ for g in (GI_CS,GI_K,GE_CS,GE_K):
 AU=pd.DataFrame(rows); AU.to_csv(W+'audit_precision_recall.csv',index=False); print(AU.round(3).to_string())
 # ---------------- Figure A: precision & recall ----------------
 fig,axs=plt.subplots(1,2,figsize=(12.5,5.2))
-labs=['I: Cs-Glu\n(0, +10 mV)','I: KCl + DNQX/AP5\n(-60 mV)','E: Cs-Glu\n(-80, -70 mV)','E: K-Glu +\ngabazine (-60 mV)']
-cols=[CS,CUR,CS,CUR]
+# order: current lab (orange) on the left, Cs-Glu (green) on the right, IPSC pair then EPSC pair
+labs=['I: KCl + DNQX/AP5\n(-60 mV)','I: Cs-Glu\n(0, +10 mV)','E: K-Glu +\ngabazine (-60 mV)','E: Cs-Glu\n(-80, -70 mV)']
+cols=[CUR,CS,CUR,CS]
+AUp=AU.iloc[[1,0,3,2]].reset_index(drop=True)
 for ax,(k,lo,hi,t) in zip(axs,[('recall','recall_lo','recall_hi','A  Recall: share of real events that miniML finds'),('precision','prec_lo','prec_hi','B  Precision ("accuracy"): share of miniML events that are real')]):
-    for i,(r,c) in enumerate(zip(AU.itertuples(),cols)):
-        v=getattr(r,k); l=getattr(r,lo); h=getattr(r,hi)
+    # K-Glu + gabazine (index 2) has no recall: the missed events cannot be audited without Sam's recordings, so only precision is shown for it
+    keep=[0,1,3] if k=='recall' else [0,1,2,3]
+    for i,j in enumerate(keep):
+        r=AUp.iloc[j]; c=cols[j]
+        v=r[k]; l=r[lo]; h=r[hi]
         ax.bar(i,v,width=.55,color=c,alpha=.25,edgecolor=c,lw=1.4)
         ax.errorbar(i,v,yerr=[[v-l],[h-v]],color=c,lw=2,capsize=6)
         ax.text(i,min(h+.03,1.06),f'{v*100:.0f}%',ha='center',va='bottom',fontsize=11,fontweight='bold',color='#222')
-        ax.text(i,-.035,f'{r.windows} windows, {r.files} files\n{r.true_events} real events',ha='center',va='top',fontsize=7.5,color='#333',transform=ax.get_xaxis_transform())
-    ax.set_xticks(range(4)); ax.set_xticklabels(labs,fontsize=8); ax.tick_params(axis='x',pad=34)
-    ax.set_ylim(0,1.15); ax.set_yticks(np.arange(0,1.01,.2)); ax.set_yticklabels([f'{int(v*100)}%' for v in np.arange(0,1.01,.2)]); ax.set_xlim(-.6,3.6)
+        n2=f"{int(r.true_events)} real events" if k=='recall' else f"{int(r.miniML_markers)} miniML markers"
+        ax.text(i,-.035,f'{int(r.windows)} windows, {int(r.files)} files\n{n2}',ha='center',va='top',fontsize=7.5,color='#333',transform=ax.get_xaxis_transform())
+    ax.set_xticks(range(len(keep))); ax.set_xticklabels([labs[j] for j in keep],fontsize=8); ax.tick_params(axis='x',pad=34)
+    ax.set_ylim(0,1.15); ax.set_yticks(np.arange(0,1.01,.2)); ax.set_yticklabels([f'{int(v*100)}%' for v in np.arange(0,1.01,.2)]); ax.set_xlim(-.6,len(keep)-.4)
     ax.set_title(t,loc='left',fontsize=9.5); ax.axhline(1,color='#999',lw=.7,ls='--',zorder=0)
 axs[0].set_ylabel('Recall'); axs[1].set_ylabel('Precision')
-foot(fig,'Random 3-s audit windows only (unbiased); old K-Glu no-blocker recordings and recordings with unconfirmed blockers excluded. Bar = pooled over windows; whiskers = 95% bootstrap CI resampling files.\nRecall = real events found by miniML / all real events; precision = miniML events that are real / all miniML events. Real events = audited truth (miniML hits confirmed + events added by hand).',y=.005)
-save(fig,O+'Lab_Fig_audit_precision_recall.png',rect=(0,.07,1,1))
+foot(fig,'Random 3-s audit windows only (unbiased); skipped windows, old K-Glu no-blocker recordings and recordings with unconfirmed blockers excluded.\nBar = pooled over windows; whiskers = 95% bootstrap CI resampling files. No recall for K-Glu + gabazine (missed events cannot be audited without Sam\'s recordings).\nRecall = real events found by miniML / all real events; precision = miniML events that are real / all miniML events. Real events = audited truth (miniML hits confirmed + events added by hand).',y=.005)
+save(fig,O+'Lab_Fig_audit_precision_recall.png',rect=(0,.10,1,1))
 # ---------------- per-cell tables ----------------
 def holm(ps):
     ps=np.array(ps); o=np.argsort(ps); out=np.empty(len(ps)); run=0
@@ -91,7 +97,7 @@ ax.scatter(rk.mini_same,rk.aud,s=26,color=CUR,alpha=.85,label=f'KCl cells (n={le
 ax.scatter(rc.mini_same,rc.aud,s=26,color=CS,alpha=.85,label=f'Cs-Glu cells (n={len(rc)})',edgecolor='w',lw=.5)
 ax.set_xlim(0,mx); ax.set_ylim(0,mx); ax.set_aspect('equal'); ax.set_xlabel('miniML IPSC frequency in the same windows (Hz)'); ax.set_ylabel('Audited (true) IPSC frequency (Hz)')
 ax.set_title('B  Per cell: audited vs miniML in the same windows',loc='left'); ax.legend(frameon=False,loc='upper left'); ax.text(mx*.02,mx*.62,'dashed line:\nminiML = audit',fontsize=7.5,color='#666')
-foot(fig,'Panel A: one dot per cell; paper = published control cells. Current-lab and Cs values = mean over that cell\'s random 3-s audit windows\n(KCl: 24 cells, 42 windows; Cs at 0 mV: 15 cells, 46 windows; 1-4 windows per cell, so each cell is a noisy estimate).\n'+'Stars: Mann-Whitney U, Holm over all 6 pairs; * p<0.05, ** p<0.01, *** p<0.001; bracket only when Cs differs significantly from that group.',y=.005)
+foot(fig,'Panel A: one dot per cell; paper = published control cells. Current-lab and Cs values = mean over that cell\'s random 3-s audit windows\n(KCl: '+f'{len(rk)} cells, {int(rk.w.sum())} windows; Cs at 0 mV: {len(rc)} cells, {int(rc.w.sum())} windows'+'; '+f'{int(min(rk.w.min(),rc.w.min()))}-{int(max(rk.w.max(),rc.w.max()))}'+' windows per cell, so each cell is a noisy estimate).\n'+'Stars: Mann-Whitney U, Holm over all 6 pairs; * p<0.05, ** p<0.01, *** p<0.001; bracket only when Cs differs significantly from that group.',y=.005)
 save(fig,O+'Lab_Fig_audited_ipsc.png',rect=(0,.1,1,1))
 # ---------------- Figure C: projected perfect miniML ----------------
 fk=AU.set_index('group').scale_true_over_markers; fkl=AU.set_index('group').scale_lo; fkh=AU.set_index('group').scale_hi
@@ -123,10 +129,10 @@ for i,(n,mk,ck_,mc,cc) in enumerate(sc):
     ax.errorbar(i+.12,mc,yerr=[[mc-cc[0]],[cc[1]-mc]],fmt='s',color=CS,ms=8,capsize=4,lw=1.8,label='Advaith Cs-Glu (0 mV)' if i==0 else None)
     ax.text(i-.12,ck_[1]+.35,f'{mk:.1f}',ha='center',fontsize=8.5,color=CUR); ax.text(i+.12,cc[1]+.35,f'{mc:.1f}',ha='center',fontsize=8.5,color=CS)
     SC.append(dict(scenario=n.replace('\n',' '),kcl_median=mk,kcl_lo=ck_[0],kcl_hi=ck_[1],cs_median=mc,cs_lo=cc[0],cs_hi=cc[1],ratio=mk/mc))
-ax.set_xticks(range(3)); ax.set_xticklabels([s[0]+f'\nKCl / Cs = {s[1]/s[3]:.1f}x' for s in sc],fontsize=8.5); ax.tick_params(axis='x',pad=4); ax.set_xlim(-.6,2.6); ax.set_ylim(0,max(s['kcl_hi'] for s in SC)*1.15)
-ax.set_ylabel('Median IPSC frequency per cell (Hz)'); ax.set_title('B  Median per group under three views',loc='left'); ax.legend(frameon=False,loc='lower left',fontsize=7.5)
+ax.set_xticks(range(3)); ax.set_xticklabels([s[0]+f'\nKCl / Cs = {s[1]/s[3]:.1f}x' for s in sc],fontsize=8.5); ax.tick_params(axis='x',pad=4); ax.set_xlim(-.6,2.6); ax.set_ylim(0,max(s['kcl_hi'] for s in SC)*1.22)
+ax.set_ylabel('Median IPSC frequency per cell (Hz)'); ax.set_title('B  Median per group under three views',loc='left'); ax.legend(frameon=False,loc='upper left',ncol=2,fontsize=7.5,columnspacing=1.0,handletextpad=.3)
 pd.DataFrame(SC).round(3).to_csv(W+'ipsc_scenario_medians.csv',index=False)
-foot(fig,'Projection: each cell\'s miniML frequency x (real events / miniML events) from that group\'s random audit windows\n(Cs 72 windows, KCl 42 windows); paper values are not scaled. Whiskers in B: 95% bootstrap CI (cells and audit files resampled).\nStars: Mann-Whitney U, Holm over all 6 pairs; bracket only when Cs differs significantly from that group.',y=.005)
+foot(fig,'Projection: each cell\'s miniML frequency x (real events / miniML events) from that group\'s random audit windows\n(Cs '+str(int((R.group==GI_CS).sum()))+' windows, KCl '+str(int((R.group==GI_K).sum()))+' windows); paper values are not scaled. Whiskers in B: 95% bootstrap CI (cells and audit files resampled).\nStars: Mann-Whitney U, Holm over all 6 pairs; bracket only when Cs differs significantly from that group.',y=.005)
 save(fig,O+'Lab_Fig_projected_ipsc.png',rect=(0,.1,1,1))
 pd.DataFrame(ROWS).round(5).to_csv(W+'lab_audit_ipsc_stats.csv',index=False)
 print(pd.DataFrame(ROWS).query('cs_pair')[['figure','a','n_a','n_b','med_a','med_b','p','p_holm','stars']].round(4).to_string()); print(pd.DataFrame(SC).round(2).to_string())

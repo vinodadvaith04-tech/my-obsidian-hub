@@ -9,6 +9,10 @@ def grp(r):
     if r.internal=='KGlu' and r.drug=='gabazine' and r.pol=='down': return 'E: K-Glu + gabazine, -60 mV'
     return None
 P['group']=P.apply(grp,axis=1); G=P.dropna(subset=['group']).copy()
+# drop windows that were skipped / not audited (note 'skip' or all label columns empty): they have no truth, so counting their markers made them false positives
+import sys; sys.path.insert(0,'/home/claude/work/lab5')
+from audit_guard import only_audited
+G=only_audited(G,'/mnt/user-data/uploads/Ephys pilot & practice/audit/audit_labels.xlsx')   # guard: skipped/unaudited windows never counted
 for c in ('truth','mini_tp','mini_markers','alt_tp','alt_markers'): G[c+'_hz']=G[c]/G.dur
 G.to_csv('/home/claude/work/lab5/audit_groups_windows.csv',index=False)
 out=[]

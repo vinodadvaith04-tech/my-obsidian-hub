@@ -2,6 +2,9 @@ import pandas as pd, numpy as np
 A='/mnt/user-data/uploads/Ephys pilot & practice/audit/audit_labels.xlsx'
 w=pd.read_excel(A,sheet_name='audit_labels'); wi=pd.read_excel(A,sheet_name='audit_windows')[['window','end_s','stratum','directions_shown']]
 t=pd.read_excel(A,sheet_name='audit_truth_events'); ek=pd.read_excel(A,sheet_name='audit_events_key')
+import sys; sys.path.insert(0,'/home/claude/work/lab5')
+from audit_guard import only_audited
+w=only_audited(w,A)   # guard: skipped/unaudited windows never counted
 w=w.merge(wi,on='window'); w['dur']=w.end_s-w.start_s
 print(w.dur.describe().round(2).to_dict())
 # per-window per-polarity counts
