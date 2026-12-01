@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Journal/Main experiment/Master table.md",
+                "file": "Temp/NeurotechEU meeting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Master table"
+              "title": "NeurotechEU meeting"
             }
           }
         ]
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "84e089d99f77e17c",
@@ -191,6 +190,8 @@
   },
   "active": "0027c73b89a86236",
   "lastOpenFiles": [
+    "Lab Journal/Main experiment/Master table.md",
+    "Temp/NeurotechEU meeting.md",
     "Lab Journal/Staining/2. Staining Experiment.md",
     "Lab Journal/Staining/1. Staining Experiment.md",
     "Lab Journal/Staining/3. Staining Experiment.md",
@@ -208,7 +209,6 @@
     "Lab Journal/Pilot studies/Protocol.md",
     "Lab Journal/Pilot studies/Pilot studies for main.md",
     "Lab Journal/Main experiment/Naming convention.md",
-    "Lab Journal/Main experiment/Master table.md",
     "Lab Journal/Main experiment/Experiment schedule.md",
     "Lab Journal/Main experiment/Analysis nesting.md",
     "Internship/Sam Meetings/2026-11-24 Sam meeting.md",
@@ -218,7 +218,6 @@
     "Lab Journal/Ephys/KCl internal testing/2026-11-25.md",
     "Lab Journal/Ephys/KCl internal testing/2026-11-23.md",
     "Lab Journal/Ephys/3. Cs internal pilot/2026-11-12.md",
-    "Lab Journal/Ephys/3. Cs internal pilot/2026-11-17.md",
     "Lab Journal/Ephys/KCl internal testing",
     "Programming/Python/Ephys_master_scripts/pick_audit_round4.py",
     "Programming/Python/Ephys_master_scripts/pick_audit_round3.py",
