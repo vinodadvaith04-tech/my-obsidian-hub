@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Journal/Ephys/KCl internal testing/2026-12-04.md",
+                "file": "Lab Journal/Ephys/_Main Experiment/2026-12-04.md",
                 "mode": "source",
                 "source": false
               },
@@ -204,15 +204,16 @@
   },
   "active": "0027c73b89a86236",
   "lastOpenFiles": [
+    "Lab Journal/Ephys/_Main Experiment/2026-12-03.md",
+    "Lab Journal/Ephys/_Main Experiment/2026-12-04.md",
+    "Lab Journal/Ephys/KCl internal testing/2026-12-04.md",
     "Lab Journal/Ephys/KCl internal testing/2026-11-23.md",
     "Lab Journal/Ephys/KCl internal testing/2026-11-25.md",
-    "Lab Journal/Ephys/KCl internal testing/2026-12-04.md",
     "Lab Journal/Ephys/3. Cs internal pilot/2026-11-06.md",
     "Lab Journal/Ephys/3. Cs internal pilot/2026-11-05.md",
     "Lab Journal/Ephys/3. Cs internal pilot/2026-11-12.md",
     "Lab Journal/Ephys/3. Cs internal pilot/2026-11-17.md",
     "Lab Journal/Ephys/_Main Experiment/2026-11-18.md",
-    "Lab Journal/Ephys/_Main Experiment/2026-12-03.md",
     "Lab Journal/Main experiment/Master table.md",
     "Lab Journal/Ephys/_Main Experiment/2026-11-19.md",
     "Lab Journal/Main experiment/Analysis nesting.md",
@@ -229,7 +230,6 @@
     "To do/To do list.md",
     "Temp/NAM talk.md",
     "Temp/Misc.md",
-    "Temp/Geometry of decision making.md",
     "Programming/Python/Ephys_master_scripts/figure_style/k60_epsc_ipsc/K60_fig_EPSC_frequency.png",
     "Lab Journal/xAntibody problem!",
     "Lab Journal/Ephys/KCl internal testing",
