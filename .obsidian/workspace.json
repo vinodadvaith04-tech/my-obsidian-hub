@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Journal/Ephys/1. Practice/2026-09-18 Gerda recording.md",
+                "file": "Lab Journal/Daily journal/3. November/Week 4 23-11 to 27-11.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-09-18 Gerda recording"
+              "title": "Week 4 23-11 to 27-11"
             }
           },
           {
@@ -204,6 +204,11 @@
   },
   "active": "0027c73b89a86236",
   "lastOpenFiles": [
+    "Lab Journal/Daily journal/3. November/Week 3 16-11 to 20-11.md",
+    "Lab Journal/Daily journal/3. November/Week 4 23-11 to 27-11.md",
+    "Lab Journal/Daily journal/4. December/Week 1 30-11 to 4-12.md",
+    "Lab Journal/Daily journal/4. December/Week 2 7-12 to 11-12.md",
+    "Lab Journal/Ephys/1. Practice/2026-09-18 Gerda recording.md",
     "Lab Journal/Main experiment/Master table.md",
     "Lab Journal/Main experiment/Experiment schedule.md",
     "Lab Journal/Main experiment/Analysis nesting.md",
@@ -225,11 +230,6 @@
     "Lab Journal/Staining/1. Staining Experiment.md",
     "Lab Journal/Staining/3. Staining Experiment.md",
     "Lab Journal/xAntibody problem!/Anit-bodies.md",
-    "Internship/Sam Meetings/2026-11-30 Sam meeting.md",
-    "Lab Journal/xAntibody problem!/Complete anti table.md",
-    "To do/To do list.md",
-    "Temp/NAM talk.md",
-    "Temp/Misc.md",
     "Programming/Python/Ephys_master_scripts/figure_style/k60_epsc_ipsc/K60_fig_EPSC_frequency.png",
     "Lab Journal/xAntibody problem!",
     "Lab Journal/Ephys/KCl internal testing",
