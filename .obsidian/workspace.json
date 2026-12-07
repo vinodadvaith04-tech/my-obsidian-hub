@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Journal/Daily journal/3. November/Week 4 23-11 to 27-11.md",
+                "file": "Lab Journal/Main experiment/Master table.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 4 23-11 to 27-11"
+              "title": "Master table"
             }
           },
           {
@@ -94,7 +94,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "84e089d99f77e17c",
@@ -204,10 +205,11 @@
   },
   "active": "0027c73b89a86236",
   "lastOpenFiles": [
-    "Lab Journal/Daily journal/3. November/Week 3 16-11 to 20-11.md",
+    "Lab Journal/Daily journal/4. December/Week 2 7-12 to 11-12.md",
+    "Lab Journal/Daily journal/3. November/Week 2 9-11 to 13-11.md",
     "Lab Journal/Daily journal/3. November/Week 4 23-11 to 27-11.md",
     "Lab Journal/Daily journal/4. December/Week 1 30-11 to 4-12.md",
-    "Lab Journal/Daily journal/4. December/Week 2 7-12 to 11-12.md",
+    "Lab Journal/Daily journal/3. November/Week 3 16-11 to 20-11.md",
     "Lab Journal/Ephys/1. Practice/2026-09-18 Gerda recording.md",
     "Lab Journal/Main experiment/Master table.md",
     "Lab Journal/Main experiment/Experiment schedule.md",
@@ -229,7 +231,6 @@
     "Lab Journal/Staining/2. Staining Experiment.md",
     "Lab Journal/Staining/1. Staining Experiment.md",
     "Lab Journal/Staining/3. Staining Experiment.md",
-    "Lab Journal/xAntibody problem!/Anit-bodies.md",
     "Programming/Python/Ephys_master_scripts/figure_style/k60_epsc_ipsc/K60_fig_EPSC_frequency.png",
     "Lab Journal/xAntibody problem!",
     "Lab Journal/Ephys/KCl internal testing",
