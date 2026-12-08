@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Journal/Ephys/_Main Experiment/2026-12-08.md",
+                "file": "Lab Journal/Main experiment/Master table.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-08"
+              "title": "Master table"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -203,7 +202,7 @@
       "webpage-html-export:Export as HTML": false
     }
   },
-  "active": "d2233590cff909c1",
+  "active": "0027c73b89a86236",
   "lastOpenFiles": [
     "Lab Journal/Main experiment/Master table.md",
     "Lab Journal/Ephys/_Main Experiment/2026-12-08.md",
