@@ -1,5 +1,7 @@
 Title?
 Sex differences in neuroscience: from cells to behaviour. 
+Online and offline
+For all NeurotechEU universities and other
 
 50 - 60 people
 8:30-9:15 registration, drinks and welcome. 
@@ -33,7 +35,7 @@ Promotion
 	
 Rooms
 	Red room - lunch downstairs
-	Lin - 
+	Lin 1 - 
 	
 Food
 	Lunch
@@ -56,6 +58,8 @@ Room conditions
 	
 
 To Do's
-	Find speaker
+	Find speaker, find back up speakers
 	Confirm funding
 	Find volunteers
+	Confirm date
+	
