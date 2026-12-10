@@ -17,6 +17,31 @@ Sex differences in neuroscience: from cells to behaviour.
 15:00 - 15:30 Socialising and end. 
 
 Promotion
+	 WhatsApp groups
+		Personal and official
+	 University screens
+		 Ask Inge
+	 LinkedIn 
+		 Ensure people repost
+	 All NeurotechEU platforms
+	 All DCN platforms (screens etc)
+	 Donders weekly
+	 DCN weekly
+	Ask PIs to share
+	
 Rooms
+	Red room
+	Lin
+	
 Food
-Coffee
+	Lunch
+		Buy ingredients 
+		Make lunch (Sandwiches)
+	Coffee/Tea x2
+		Buy coffee/tea
+		Make coffee(black)
+		Have hot water for all types of tea
+		Sugar, milk, decaf
+		Biscuits
+Additional funding 
+	Check if there is any other funding
