@@ -3,6 +3,11 @@ Sex differences in neuroscience: from cells to behaviour.
 Online and offline
 For all NeurotechEU universities and other
 
+Microglia speaker
+Scanner speaker 
+
+
+
 50 - 60 people
 8:30-9:15 registration, drinks and welcome. 
 
