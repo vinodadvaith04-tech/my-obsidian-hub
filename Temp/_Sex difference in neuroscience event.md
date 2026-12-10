@@ -1,7 +1,8 @@
 Title?
 Sex differences in neuroscience: from cells to behaviour. 
+
 50 - 60 people
-8:15-9:15 registration, drinks and welcome. 
+8:30-9:15 registration, drinks and welcome. 
 
 9:30: start 
 9:30-9:35 - 10 mins opening talk. 
@@ -17,6 +18,7 @@ Sex differences in neuroscience: from cells to behaviour.
 15:00 - 15:30 Socialising and end. 
 
 Promotion
+	Save the date
 	 WhatsApp groups
 		Personal and official
 	 University screens
@@ -30,8 +32,8 @@ Promotion
 	Ask PIs to share
 	
 Rooms
-	Red room
-	Lin
+	Red room - lunch downstairs
+	Lin - 
 	
 Food
 	Lunch
@@ -44,4 +46,16 @@ Food
 		Sugar, milk, decaf
 		Biscuits
 Additional funding 
-	Check if there is any other funding
+	Check if there is any other funding that we can get. 
+
+Room conditions
+	Recording facility. 
+	Mics
+	Place for lunch
+	Projector
+	
+
+To Do's
+	Find speaker
+	Confirm funding
+	Find volunteers
