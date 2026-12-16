@@ -1,0 +1,127 @@
+{
+  "_about": "Every setting of the transfer-learning (TL) work in one place. Scripts read this file; nothing is hard-coded elsewhere. 'frozen' stays false until the test windows are scored (script 07 refuses to run otherwise).",
+  "version": "1.0",
+  "created": "2026-12-14",
+  "frozen": false,
+  "software": {
+    "python": "3.9 (Mac env ~/miniml_env_tf)",
+    "tensorflow": "2.20.0",
+    "keras": "3.10.0",
+    "hardware": "Apple M1, CPU only"
+  },
+  "data": {
+    "internal": "Cs-gluconate",
+    "sampling_rate_hz": 20000,
+    "audit_workbook": "audit/audit_labels.xlsx",
+    "master": "Ephys_master.xlsx",
+    "skip_note_keyword": "skip"
+  },
+  "window": {
+    "window_ms": 40,
+    "onset_fraction": 0.125,
+    "baseline_fraction": 0.1,
+    "resample_to": 600,
+    "note": "Window = 40 ms = 800 samples at 20 kHz. Event onset sits at 1/8 of the window (official miniML generator); baseline = mean of the first 10 % of the window; outward (IPSC) windows are inverted so that every event looks inward (training_direction = negative)."
+  },
+  "onset_rule": {
+    "version": "1",
+    "smoothing_samples": 5,
+    "peak_search_ms": {
+      "miniML": 3.0,
+      "click": 3.0,
+      "old": 5.0
+    },
+    "baseline_ms_before_peak": [
+      10,
+      5
+    ],
+    "onset_definition": "last sample, going back from the peak, at or below baseline + 10 % of amplitude (searched up to 12 ms back; otherwise peak minus 1.9 ms and flagged)",
+    "max_backsearch_ms": 12,
+    "fallback_rise_ms": 1.9,
+    "foot_baseline_if_amp_nonpositive": "baseline = lowest smoothed point in the 8 ms before the peak (event on the tail of an earlier event); flagged foot_baseline"
+  },
+  "negatives": {
+    "ratio_negatives_to_positives": 1.0,
+    "event_free": {
+      "max_per_audit_window": 14,
+      "margin_before_ms": 40,
+      "margin_after_ms": 10,
+      "step_ms": 2,
+      "inversion_rule": "holding >= 0 mV: inverted; holding <= -55 mV: not inverted; in between: random 50/50"
+    },
+    "hard_negatives": {
+      "source": "detector markers judged false in the audit (miniML ids M*, second detector ids O*)",
+      "exclude_if_truth_event_within_ms": 10
+    }
+  },
+  "kglu_epsc_candidates": {
+    "build": true,
+    "polarity": "down",
+    "max_fraction_of_training_windows": 0.15,
+    "used_only_if": "validation recall improves without lowering precision"
+  },
+  "split": {
+    "unit": "audited 3-second window (overlapping audited windows in one recording are merged into one block)",
+    "proportions": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "seed": 20261214,
+    "validation_and_test_from": "random-stratum windows only; targeted (disagreement) windows are used for training only"
+  },
+  "training": {
+    "frozen_layers": "all except the last four",
+    "learning_rates": [
+      1e-06,
+      1e-05,
+      0.0001,
+      0.0003,
+      0.001,
+      0.003
+    ],
+    "epsilon": 1e-08,
+    "amsgrad": true,
+    "batch_size": 64,
+    "dropout": 0.5,
+    "epochs": 100,
+    "early_stopping": {
+      "monitor": "val_loss",
+      "patience": 12,
+      "restore_best_weights": true
+    },
+    "seed": 1234,
+    "base_model": "miniML-main/models/GC_lstm_model.h5",
+    "learning_rates_note": "1e-6, 1e-5, 1e-4 run first (14 Dec); 3e-4 and 1e-3 added the same day because 1e-4 (best) sat at the upper edge of the grid and 1e-5/1e-6 had not converged by epoch 100. 3e-3 added after 1e-3 gave the best validation loss (0.119), again at the top edge; seeds 2 and 3 of 1e-3 measure run-to-run noise."
+  },
+  "detection": {
+    "window_size_samples": 800,
+    "model_threshold": "chosen on validation",
+    "peak_w": 5,
+    "rel_prom_cutoff": 0.25,
+    "batch_size": 512,
+    "hann_options_samples": [
+      {
+        "convolve_win": 20,
+        "gradient_convolve_win": 40
+      },
+      {
+        "convolve_win": 8,
+        "gradient_convolve_win": 16
+      }
+    ]
+  },
+  "target": {
+    "recall": 0.9,
+    "precision": 0.96,
+    "lower_bound_recall_to_discuss": 0.85
+  },
+  "paths": {
+    "tl_dir": "analysis/TL",
+    "dataset_dir": "analysis/TL/tl_dataset",
+    "logs_dir": "analysis/TL/logs",
+    "base_model_abs": "/Users/advaithvinod/Downloads/miniML-main (includes sEPSC scripts)/models/GC_lstm_model.h5",
+    "models_dir": "analysis/TL/models",
+    "results_dir": "analysis/TL/results"
+  }
+}
