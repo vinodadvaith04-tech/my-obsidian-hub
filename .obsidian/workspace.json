@@ -29,7 +29,10 @@
               "state": {
                 "file": "Temp/_Sex difference in neuroscience event.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "_Sex difference in neuroscience event"
