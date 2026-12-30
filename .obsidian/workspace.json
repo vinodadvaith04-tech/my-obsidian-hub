@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Journal/Ephys/1. Practice/2026-09-22 Gerda recording.md",
+                "file": "Lab Journal/Ephys/1. Practice/2026-09-29 Gerda recording.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-09-22 Gerda recording"
+              "title": "2026-09-29 Gerda recording"
             }
           },
           {
@@ -41,8 +41,7 @@
               "title": "Week 5 28-09 to 02-10"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -209,17 +208,18 @@
       "webpage-html-export:Export as HTML": false
     }
   },
-  "active": "d2233590cff909c1",
+  "active": "0027c73b89a86236",
   "lastOpenFiles": [
-    "Lab Journal/Daily journal/1. September/Week 4 21-09 to 25-09.md",
+    "Lab Journal/Ephys/1. Practice/2026-09-28 Gerda recording.md",
     "Lab Journal/Daily journal/1. September/Week 5 28-09 to 02-10.md",
+    "Lab Journal/Daily journal/1. September/Week 4 21-09 to 25-09.md",
+    "Lab Journal/Daily journal/1. September/Week 3 14-09 to 18-09.md",
+    "Lab Journal/Daily journal/1. September/Week 2 7-09 to 11-09.md",
     "Lab Journal/Ephys/1. Practice/2026-09-25 Sacha recording.md",
     "Lab Journal/Ephys/1. Practice/2026-09-22 Gerda recording.md",
     "Lab Journal/Ephys/1. Practice/2026-09-21 Sacha recording.md",
     "Lab Journal/Ephys/1. Practice/2026-09-18 Gerda recording.md",
-    "Lab Journal/Daily journal/1. September/Week 3 14-09 to 18-09.md",
     "Lab Journal/Main experiment/Master table.md",
-    "Lab Journal/Ephys/1. Practice/2026-09-28 Gerda recording.md",
     "Lab Journal/Ephys/1. Practice/2026-09-29 Gerda recording.md",
     "Lab Journal/Ephys/1. Practice/2026-10-02 Gerda recording.md",
     "Lab Journal/Ephys/1. Practice/2026-10-06 Gerda recording.md",
@@ -231,7 +231,6 @@
     "Lab Journal/Ephys/KCl internal testing/2026-12-04.md",
     "Lab Journal/Ephys/KCl internal testing/2026-11-25.md",
     "Lab Journal/Ephys/KCl internal testing/2026-11-23.md",
-    "Lab Journal/Daily journal/1. September/Week 2 7-09 to 11-09.md",
     "Lab Journal/Daily journal/1. September/Week 1 31-08 to 04-09.md",
     "Lab Journal/Misc.md",
     "Lab Journal/Main experiment/Analysis nesting.md",
