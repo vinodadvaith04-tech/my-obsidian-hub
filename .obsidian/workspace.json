@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Internship/Sam Meetings/2026-11-30 Sam meeting.md",
+                "file": "Lab Journal/Misc.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-11-30 Sam meeting"
+              "title": "Misc"
             }
           }
         ],
@@ -208,11 +208,15 @@
   },
   "active": "d2233590cff909c1",
   "lastOpenFiles": [
+    "Lab Journal/Main experiment/Analysis nesting.md",
+    "Lab Journal/Misc.md",
+    "Lab Journal/Daily journal/1. September/Week 2 7-09 to 11-09.md",
+    "Lab Journal/Daily journal/1. September/Week 1 31-08 to 04-09.md",
+    "Internship/Sam Meetings/2026-11-30 Sam meeting.md",
     "Internship/Sam Meetings/2026-11-24 Sam meeting.md",
     "Temp/_Sex difference in neuroscience event.md",
     "Internship/Corette Meetings/2026-12-11.md",
     "Lab Journal/Staining/2. Staining Experiment.md",
-    "Internship/Sam Meetings/2026-11-30 Sam meeting.md",
     "Internship/Sam Meetings/2026-12-07.md",
     "Lab Journal/Staining/3. Staining Experiment.md",
     "Lab Journal/Main experiment/Master table.md",
@@ -225,15 +229,11 @@
     "Lab Journal/Daily journal/3. November/Week 3 16-11 to 20-11.md",
     "Lab Journal/Ephys/1. Practice/2026-09-18 Gerda recording.md",
     "Lab Journal/Main experiment/Experiment schedule.md",
-    "Lab Journal/Main experiment/Analysis nesting.md",
     "Lab Journal/Ephys/_Main Experiment/2026-12-03.md",
     "Lab Journal/Ephys/KCl internal testing/2026-12-04.md",
     "Lab Journal/Ephys/KCl internal testing/2026-11-23.md",
     "Lab Journal/Ephys/KCl internal testing/2026-11-25.md",
     "Lab Journal/Ephys/3. Cs internal pilot/2026-11-06.md",
-    "Lab Journal/Ephys/3. Cs internal pilot/2026-11-05.md",
-    "Lab Journal/Ephys/3. Cs internal pilot/2026-11-12.md",
-    "Lab Journal/Ephys/3. Cs internal pilot/2026-11-17.md",
     "Programming/Python/Ephys_master_scripts/figure_style/k60_epsc_ipsc/K60_fig_EPSC_frequency.png",
     "Lab Journal/xAntibody problem!",
     "Lab Journal/Ephys/KCl internal testing",
