@@ -8,7 +8,7 @@
 | Manual check 3 |                    | 116                  | 179                 | 32              | 52                 |
 | Manual check 4 |                    | 109                  | 153                 | 38              | 51                 |
 | Manual check 4 |                    | 90                   | 150                 | 41              | 51                 |
-Notes: Good cell, was very hard to patch. Resting membrane potentiate was very low, very easy to fire. Weird recording, old cell??
+Notes: Good cell, was very hard to patch. Resting membrane potential was very low, very easy to fire. Weird recording, old cell??
 
 
 ### Patching protocol###

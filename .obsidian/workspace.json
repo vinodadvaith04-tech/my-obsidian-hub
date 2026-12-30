@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Journal/Ephys/1. Practice/2026-09-21 Sacha recording.md",
+                "file": "Lab Journal/Ephys/1. Practice/2026-09-22 Gerda recording.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-09-21 Sacha recording"
+              "title": "2026-09-22 Gerda recording"
             }
           },
           {
@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Journal/Ephys/1. Practice/2026-09-18 Gerda recording.md",
+                "file": "Lab Journal/Daily journal/1. September/Week 5 28-09 to 02-10.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-09-18 Gerda recording"
+              "title": "Week 5 28-09 to 02-10"
             }
           }
         ],
@@ -211,12 +211,14 @@
   },
   "active": "d2233590cff909c1",
   "lastOpenFiles": [
+    "Lab Journal/Daily journal/1. September/Week 4 21-09 to 25-09.md",
+    "Lab Journal/Daily journal/1. September/Week 5 28-09 to 02-10.md",
+    "Lab Journal/Ephys/1. Practice/2026-09-25 Sacha recording.md",
+    "Lab Journal/Ephys/1. Practice/2026-09-22 Gerda recording.md",
     "Lab Journal/Ephys/1. Practice/2026-09-21 Sacha recording.md",
     "Lab Journal/Ephys/1. Practice/2026-09-18 Gerda recording.md",
     "Lab Journal/Daily journal/1. September/Week 3 14-09 to 18-09.md",
     "Lab Journal/Main experiment/Master table.md",
-    "Lab Journal/Ephys/1. Practice/2026-09-22 Gerda recording.md",
-    "Lab Journal/Ephys/1. Practice/2026-09-25 Sacha recording.md",
     "Lab Journal/Ephys/1. Practice/2026-09-28 Gerda recording.md",
     "Lab Journal/Ephys/1. Practice/2026-09-29 Gerda recording.md",
     "Lab Journal/Ephys/1. Practice/2026-10-02 Gerda recording.md",
@@ -235,8 +237,6 @@
     "Lab Journal/Main experiment/Analysis nesting.md",
     "Internship/Sam Meetings/2026-11-30 Sam meeting.md",
     "Internship/Sam Meetings/2026-11-24 Sam meeting.md",
-    "Temp/_Sex difference in neuroscience event.md",
-    "Internship/Corette Meetings/2026-12-11.md",
     "Programming/Python/Ephys_master_scripts/figure_style/k60_epsc_ipsc/K60_fig_EPSC_frequency.png",
     "Lab Journal/xAntibody problem!",
     "Lab Journal/Ephys/KCl internal testing",
